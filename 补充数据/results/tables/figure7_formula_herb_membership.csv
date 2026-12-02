@@ -1,0 +1,47 @@
+﻿herb,herb_pinyin,LHQW,QFPD,JHQG,SFJD,XFBD,HSBD,formula_count,formula_combination,herb_id
+甘草,Gan Cao,True,True,True,True,True,True,6,LHQW;QFPD;JHQG;SFJD;XFBD;HSBD,1
+苦杏仁,Ku Xing Ren,True,True,True,False,True,True,5,LHQW;QFPD;JHQG;XFBD;HSBD,2
+麻黄,Ma Huang,True,True,True,False,True,True,5,LHQW;QFPD;JHQG;XFBD;HSBD,3
+石膏,Shi Gao,True,True,True,False,True,True,5,LHQW;QFPD;JHQG;XFBD;HSBD,4
+广藿香,Guang Huo Xiang,True,True,False,False,True,True,4,LHQW;QFPD;XFBD;HSBD,5
+连翘,Lian Qiao,True,False,True,True,False,False,3,LHQW;JHQG;SFJD,6
+板蓝根,Ban Lan Gen,True,False,False,True,False,False,2,LHQW;SFJD,7
+半夏,Ban Xia,False,True,False,False,False,True,2,QFPD;HSBD,8
+苍术,Cang Zhu,False,False,False,False,True,True,2,XFBD;HSBD,9
+柴胡,Chai Hu,False,True,False,True,False,False,2,QFPD;SFJD,10
+大黄,Da Huang,True,False,False,False,False,True,2,LHQW;HSBD,11
+茯苓,Fu Ling,False,True,False,False,False,True,2,QFPD;HSBD,12
+虎杖,Hu Zhang,False,False,False,True,True,False,2,SFJD;XFBD,13
+黄芩,Huang Qin,False,True,True,False,False,False,2,QFPD;JHQG,14
+金银花,Jin Yin Hua,True,False,True,False,False,False,2,LHQW;JHQG,15
+芦根,Lu Gen,False,False,False,True,True,False,2,SFJD;XFBD,16
+马鞭草,Ma Bian Cao,False,False,False,True,True,False,2,SFJD;XFBD,17
+青蒿,Qing Hao,False,False,True,False,True,False,2,JHQG;XFBD,18
+葶苈子,Ting Li Zi,False,False,False,False,True,True,2,XFBD;HSBD,19
+败酱草,Bai Jiang Cao,False,False,False,True,False,False,1,SFJD,20
+白术,Bai Zhu,False,True,False,False,False,False,1,QFPD,21
+薄荷,Bo He,False,False,True,False,False,False,1,JHQG,22
+薄荷脑,Bo He Nao,True,False,False,False,False,False,1,LHQW,23
+草果,Cao Guo,False,False,False,False,False,True,1,HSBD,24
+陈皮,Chen Pi,False,True,False,False,False,False,1,QFPD,25
+赤芍,Chi Shao,False,False,False,False,False,True,1,HSBD,26
+桂枝,Gui Zhi,False,True,False,False,False,False,1,QFPD,27
+红景天,Hong Jing Tian,True,False,False,False,False,False,1,LHQW,28
+厚朴,Hou Po,False,False,False,False,False,True,1,HSBD,29
+化橘红,Hua Ju Hong,False,False,False,False,True,False,1,XFBD,30
+黄芪,Huang Qi,False,False,False,False,False,True,1,HSBD,31
+款冬花,Kuan Dong Hua,False,True,False,False,False,False,1,QFPD,32
+绵马贯众,Mian Ma Guan Zhong,True,False,False,False,False,False,1,LHQW,33
+牛蒡子,Niu Bang Zi,False,False,True,False,False,False,1,JHQG,34
+山药,Shan Yao,False,True,False,False,False,False,1,QFPD,35
+射干,She Gan,False,True,False,False,False,False,1,QFPD,36
+生姜,Sheng Jiang,False,True,False,False,False,False,1,QFPD,37
+细辛,Xi Xin,False,True,False,False,False,False,1,QFPD,38
+薏苡仁,Yi Yi Ren,False,False,False,False,True,False,1,XFBD,39
+鱼腥草,Yu Xing Cao,True,False,False,False,False,False,1,LHQW,40
+泽泻,Ze Xie,False,True,False,False,False,False,1,QFPD,41
+浙贝母,Zhe Bei Mu,False,False,True,False,False,False,1,JHQG,42
+知母,Zhi Mu,False,False,True,False,False,False,1,JHQG,43
+枳实,Zhi Shi,False,True,False,False,False,False,1,QFPD,44
+猪苓,Zhu Ling,False,True,False,False,False,False,1,QFPD,45
+紫菀,Zi Wan,False,True,False,False,False,False,1,QFPD,46

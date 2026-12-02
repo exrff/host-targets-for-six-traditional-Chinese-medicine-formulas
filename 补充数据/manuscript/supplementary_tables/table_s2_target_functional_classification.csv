@@ -1,0 +1,141 @@
+﻿Target ID,Gene symbol,Target name,No. of formulas,Functional class,Primary category,Review outcome,Review confidence,Ambiguity level
+1,NFKB1,nuclear factor kappa B subunit 1,6,PSH+BIR,BIR,Manual review; classification revised,High,Medium
+2,IL1B,interleukin 1 beta,6,PSH+BIR,BIR,Manual review; classification revised,High,Medium
+3,CASP3,caspase 3,6,PSH+BIR,PSH,Manual review; classification retained,High,Medium
+4,HMOX1,heme oxygenase 1,6,PSH+BIR,PSH,Manual review; classification retained,High,Medium
+5,GABPA,GA binding protein transcription factor subunit alpha,6,PSH,PSH,Manual review; classification retained,Medium,Low
+6,SOD1,superoxide dismutase 1,6,PSH+BIR,PSH,Manual review; classification retained,High,Medium
+7,AKT1,AKT serine/threonine kinase 1,6,PSH+BIR,PSH,Manual review; classification retained,High,Medium
+8,BAX,"BCL2 associated X, apoptosis regulator",6,PSH,PSH,Manual review; classification retained,High,Low
+9,PRKAA1,protein kinase AMP-activated catalytic subunit alpha 1,6,PSH+BIR,PSH,Manual review; classification retained,Medium,Medium
+10,MAPK14,mitogen-activated protein kinase 14,6,PSH+BIR,PSH,Manual review; classification retained,Medium,Medium
+11,NLRP3,NLR family pyrin domain containing 3,6,PSH+BIR+IV,BIR,Manual review; classification revised,High,High
+12,PPARG,peroxisome proliferator activated receptor gamma,6,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+13,TP53,tumor protein p53,6,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+14,KEAP1,kelch like ECH associated protein 1,6,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+15,CAT,catalase,6,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+16,GPX1,glutathione peroxidase 1,6,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+17,TGFB1,transforming growth factor beta 1,6,PSH+BIR,PSH,Manual review; classification revised,High,Medium
+18,PARP1,poly(ADP-ribose) polymerase 1,6,Unresolved,Unresolved,Rule-based; not manually reviewed,Not applicable,Unresolved
+19,SIRT1,sirtuin 1,6,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+20,STAT1,signal transducer and activator of transcription 1,6,BIR+IV,IV,Manual review; classification revised,High,Medium
+21,MAPK9,mitogen-activated protein kinase 9,6,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+22,TJP1,tight junction protein 1,6,PSH+IV,IV,Rule-based; not manually reviewed,Not applicable,Medium
+23,TLR4,toll like receptor 4,6,PSH+BIR+IV,BIR,Manual review; classification revised,High,High
+24,NQO1,NAD(P)H quinone dehydrogenase 1,6,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+25,MAPK1,mitogen-activated protein kinase 1,5,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+26,STAT3,signal transducer and activator of transcription 3,5,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+27,SOD2,superoxide dismutase 2,5,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+28,SMAD3,SMAD family member 3,5,PSH+BIR,PSH,Manual review; classification revised,High,Medium
+29,PPARGC1A,PPARG coactivator 1 alpha,5,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+30,SMAD2,SMAD family member 2,5,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+31,BRD2,bromodomain containing 2,5,IV,IV,Manual review; classification revised,Medium,Low
+32,PLOD1,"procollagen-lysine,2-oxoglutarate 5-dioxygenase 1",5,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+33,CPT1A,carnitine palmitoyltransferase 1A,5,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+34,LYN,"LYN proto-oncogene, Src family tyrosine kinase",5,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+35,PXN,paxillin,5,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+36,NGF,nerve growth factor,5,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+37,ROCK2,Rho associated coiled-coil containing protein kinase 2,5,Unresolved,Unresolved,Rule-based; not manually reviewed,Not applicable,Unresolved
+38,SREBF1,sterol regulatory element binding transcription factor 1,4,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+39,PIK3CA,"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",4,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+40,JAK2,Janus kinase 2,4,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+41,CCND1,cyclin D1,4,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+42,CTNNB1,catenin beta 1,4,PSH+BIR+IV,PSH,Manual review; classification revised,Medium,High
+43,MAPK3,mitogen-activated protein kinase 3,4,PSH+BIR+IV,IV,Rule-based; not manually reviewed,Not applicable,High
+44,NFE2L2,"nuclear factor, erythroid 2 like 2",4,PSH+BIR+IV,PSH,Manual review; classification revised,High,High
+45,HMGB1,high mobility group box 1,4,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+46,SNCA,synuclein alpha,4,BIR,BIR,Rule-based; not manually reviewed,Not applicable,Low
+47,FAS,Fas cell surface death receptor,4,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+48,CYCS,"cytochrome c, somatic",4,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+49,TFEB,transcription factor EB,4,PSH+IV,PSH,Manual review; classification revised,Medium,Medium
+50,ACOX1,acyl-CoA oxidase 1,4,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+51,PPARA,peroxisome proliferator activated receptor alpha,4,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+52,HIF1A,hypoxia inducible factor 1 subunit alpha,4,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+53,ICAM1,intercellular adhesion molecule 1,4,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+54,IKBKB,inhibitor of nuclear factor kappa B kinase subunit beta,4,PSH+BIR+IV,IV,Rule-based; not manually reviewed,Not applicable,High
+55,BCAM,basal cell adhesion molecule (Lutheran blood group),4,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+56,CDC25C,cell division cycle 25C,4,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+57,CLDN1,claudin 1,4,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+58,EHMT2,euchromatic histone lysine methyltransferase 2,4,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+59,PRRT2,proline rich transmembrane protein 2,4,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+60,PTK2,protein tyrosine kinase 2,4,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+61,PTPN1,protein tyrosine phosphatase non-receptor type 1,4,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+62,TLR7,toll like receptor 7,4,BIR+IV,IV,Rule-based; not manually reviewed,Not applicable,Medium
+63,EPHB2,EPH receptor B2,3,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+64,MTOR,mechanistic target of rapamycin kinase,3,PSH+BIR+IV,PSH,Manual review; classification revised,Medium,High
+65,GSK3B,glycogen synthase kinase 3 beta,3,PSH+BIR+IV,IV,Rule-based; not manually reviewed,Not applicable,High
+66,BCL2L1,BCL2 like 1,3,PSH+BIR+IV,PSH,Manual review; classification revised,High,High
+67,CTSK,cathepsin K,3,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+68,RIPK1,receptor interacting serine/threonine kinase 1,3,PSH+BIR+IV,BIR,Manual review; classification revised,High,High
+69,BECN1,beclin 1,3,PSH+BIR+IV,IV,Manual review; classification retained,Medium,High
+70,MKI67,marker of proliferation Ki-67,3,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+71,ABCB1,ATP binding cassette subfamily B member 1,3,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+72,CREB1,cAMP responsive element binding protein 1,3,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+73,MUC5AC,"mucin 5AC, oligomeric mucus/gel-forming",3,BIR,BIR,Rule-based; not manually reviewed,Not applicable,Low
+74,CHUK,component of inhibitor of nuclear factor kappa B kinase complex,3,PSH+BIR+IV,IV,Rule-based; not manually reviewed,Not applicable,High
+75,JAK1,Janus kinase 1,3,BIR+IV,BIR,Manual review; classification revised,High,Medium
+76,JUN,"Jun proto-oncogene, AP-1 transcription factor subunit",3,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+77,TFAM,"transcription factor A, mitochondrial",2,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+78,SOX2,SRY-box transcription factor 2,2,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+79,ABCC2,ATP binding cassette subfamily C member 2,2,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+80,APP,amyloid beta precursor protein,2,PSH+BIR,PSH,Manual review; classification revised,Medium,Medium
+81,CDH1,cadherin 1,2,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+82,KRAS,"KRAS proto-oncogene, GTPase",2,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+83,XIAP,X-linked inhibitor of apoptosis,2,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+84,GSDMD,gasdermin D,2,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+85,ADAM10,ADAM metallopeptidase domain 10,2,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+86,AHR,aryl hydrocarbon receptor,2,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+87,FASN,fatty acid synthase,2,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+88,FN1,fibronectin 1,2,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+89,HDAC9,histone deacetylase 9,2,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+90,PCK2,"phosphoenolpyruvate carboxykinase 2, mitochondrial",2,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+91,TET3,tet methylcytosine dioxygenase 3,2,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+92,TMPRSS11D,transmembrane serine protease 11D,2,IV,IV,Manual review; classification revised,Medium,Low
+93,ACACA,acetyl-CoA carboxylase alpha,2,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+94,ALDH7A1,aldehyde dehydrogenase 7 family member A1,2,PSH,PSH,Manual review; classification revised,Low,Low
+95,KRT18,keratin 18,2,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+96,PRKACA,protein kinase cAMP-activated catalytic subunit alpha,2,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+97,SLC17A5,solute carrier family 17 member 5,2,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+98,CAV1,caveolin 1,2,PSH+IV,IV,Rule-based; not manually reviewed,Not applicable,Medium
+99,F2,"coagulation factor II, thrombin",2,PSH+BIR,PSH,Manual review; classification revised,High,Medium
+100,CDKN2A,cyclin dependent kinase inhibitor 2A,2,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+101,HSPA5,heat shock protein family A (Hsp70) member 5,1,PSH+BIR+IV,PSH,Manual review; classification revised,Medium,High
+102,LDHB,lactate dehydrogenase B,1,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+103,ABCB11,ATP binding cassette subfamily B member 11,1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+104,ACE2,angiotensin I converting enzyme 2,1,IV,IV,Rule-based; not manually reviewed,Not applicable,Low
+105,BNIP3,BCL2 interacting protein 3,1,PSH,PSH,Manual review; classification revised,Medium,Low
+106,BNIP3L,BCL2 interacting protein 3 like,1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+107,CAMK2G,calcium/calmodulin dependent protein kinase II gamma,1,BIR+IV,BIR,Manual review; classification revised,Low,Medium
+108,CSNK2A1,casein kinase 2 alpha 1,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+109,EIF2AK3,eukaryotic translation initiation factor 2 alpha kinase 3,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+110,GAA,"glucosidase alpha, acid",1,BIR,BIR,Rule-based; not manually reviewed,Not applicable,Low
+111,GPM6A,glycoprotein M6A,1,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+112,HMGCR,3-hydroxy-3-methylglutaryl-CoA reductase,1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+113,HSPB1,heat shock protein family B (small) member 1,1,PSH,PSH,Manual review; classification revised,Medium,Low
+114,PRKAB1,protein kinase AMP-activated non-catalytic subunit beta 1,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+115,PTPN11,protein tyrosine phosphatase non-receptor type 11,1,PSH+BIR+IV,IV,Rule-based; not manually reviewed,Not applicable,High
+116,NOS1,nitric oxide synthase 1,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+117,ATF6,activating transcription factor 6,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+118,IL18,interleukin 18,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+119,LDHA,lactate dehydrogenase A,1,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+120,GFAP,glial fibrillary acidic protein,1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+121,GGT1,gamma-glutamyltransferase 1,1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+122,SRC,"SRC proto-oncogene, non-receptor tyrosine kinase",1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+123,TNNI3,"troponin I3, cardiac type",1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+124,VIM,vimentin,1,PSH+BIR+IV,IV,Manual review; classification retained,Medium,High
+125,FLG,filaggrin,1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+126,IL17A,interleukin 17A,1,PSH+BIR,BIR,Manual review; classification revised,High,Medium
+127,MPO,myeloperoxidase,1,BIR,BIR,Rule-based; not manually reviewed,Not applicable,Low
+128,BIRC3,baculoviral IAP repeat containing 3,1,PSH+BIR,BIR,Manual review; classification revised,High,Medium
+129,CDH2,cadherin 2,1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+130,SLC22A8,solute carrier family 22 member 8,1,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+131,AGER,advanced glycosylation end-product specific receptor,1,BIR,BIR,Rule-based; not manually reviewed,Not applicable,Low
+132,SLC52A2,solute carrier family 52 member 2,1,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+133,TIMP2,TIMP metallopeptidase inhibitor 2,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+134,SELP,selectin P,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+135,TF,transferrin,1,PSH,PSH,Rule-based; not manually reviewed,Not applicable,Low
+136,PDE3B,phosphodiesterase 3B,1,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+137,TRPC4,transient receptor potential cation channel subfamily C member 4,1,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+138,AP4M1,adaptor related protein complex 4 subunit mu 1,1,Unresolved,Unresolved,Manual review; retained as unresolved,Low,Unresolved
+139,CASP8,caspase 8,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium
+140,LAMP1,lysosomal associated membrane protein 1,1,PSH+BIR,PSH,Rule-based; not manually reviewed,Not applicable,Medium

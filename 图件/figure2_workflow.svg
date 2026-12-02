@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="597.6pt" height="360pt" viewBox="0 0 597.6 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T15:00:11.341825</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 597.6 360 
+L 597.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.383012 85.824 
+L 279.380988 85.824 
+Q 285.75738 85.824 285.75738 82.0224 
+L 285.75738 22.2336 
+Q 285.75738 18.432 279.380988 18.432 
+L 28.383012 18.432 
+Q 22.00662 18.432 22.00662 22.2336 
+L 22.00662 82.0224 
+Q 22.00662 85.824 28.383012 85.824 
+z
+" clip-path="url(#pc0e7f92820)" style="fill: #e7eff7; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 318.219012 85.824 
+L 569.216988 85.824 
+Q 575.59338 85.824 575.59338 82.0224 
+L 575.59338 22.2336 
+Q 575.59338 18.432 569.216988 18.432 
+L 318.219012 18.432 
+Q 311.84262 18.432 311.84262 22.2336 
+L 311.84262 82.0224 
+Q 311.84262 85.824 318.219012 85.824 
+z
+" clip-path="url(#pc0e7f92820)" style="fill: #e7f2ee; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 28.383012 168.768 
+L 279.380988 168.768 
+Q 285.75738 168.768 285.75738 164.9664 
+L 285.75738 112.0896 
+Q 285.75738 108.288 279.380988 108.288 
+L 28.383012 108.288 
+Q 22.00662 108.288 22.00662 112.0896 
+L 22.00662 164.9664 
+Q 22.00662 168.768 28.383012 168.768 
+z
+" clip-path="url(#pc0e7f92820)" style="fill: #e7eff7; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 95.045292 267.264 
+L 502.554708 267.264 
+Q 508.9311 267.264 508.9311 263.4624 
+L 508.9311 207.1296 
+Q 508.9311 203.328 502.554708 203.328 
+L 95.045292 203.328 
+Q 88.6689 203.328 88.6689 207.1296 
+L 88.6689 263.4624 
+Q 88.6689 267.264 95.045292 267.264 
+z
+" clip-path="url(#pc0e7f92820)" style="fill: #f8efe0; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 22.586292 346.752 
+L 192.430188 346.752 
+Q 198.80658 346.752 198.80658 342.9504 
+L 198.80658 296.9856 
+Q 198.80658 293.184 192.430188 293.184 
+L 22.586292 293.184 
+Q 16.2099 293.184 16.2099 296.9856 
+L 16.2099 342.9504 
+Q 16.2099 346.752 22.586292 346.752 
+z
+" clip-path="url(#pc0e7f92820)" style="fill: #e7eff7; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 213.878052 346.752 
+L 383.721948 346.752 
+Q 390.09834 346.752 390.09834 342.9504 
+L 390.09834 296.9856 
+Q 390.09834 293.184 383.721948 293.184 
+L 213.878052 293.184 
+Q 207.50166 293.184 207.50166 296.9856 
+L 207.50166 342.9504 
+Q 207.50166 346.752 213.878052 346.752 
+z
+" clip-path="url(#pc0e7f92820)" style="fill: #e7eff7; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 405.169812 346.752 
+L 575.013708 346.752 
+Q 581.3901 346.752 581.3901 342.9504 
+L 581.3901 296.9856 
+Q 581.3901 293.184 575.013708 293.184 
+L 405.169812 293.184 
+Q 398.79342 293.184 398.79342 296.9856 
+L 398.79342 342.9504 
+Q 398.79342 346.752 405.169812 346.752 
+z
+" clip-path="url(#pc0e7f92820)" style="fill: #e7eff7; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(85.775437 47.100949)">6 首方剂，81 条组成记录</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(109.0695 65.592551)">46 种药材及组分</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(385.338937 46.860012)">BioGRID、Reactome</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(378.093 65.592551)">8 632 个候选人宿主靶点</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(64.484812 133.483137)">HERB 提取、证据分层与符号统一</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(111.551062 151.975676)">257 个候选靶点</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 153.882 88.690219 
+Q 153.882 97.057761 153.882 104.195466 
+" style="fill: none; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 155.882 100.195466 
+L 153.882 104.195466 
+L 151.882 100.195466 
+z
+" style="fill: #607788; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 155.751853 170.34866 
+Q 194.461225 185.184837 232.022217 199.580874 
+" style="fill: none; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 229.002925 196.281802 
+L 232.022217 199.580874 
+L 227.571385 200.016864 
+z
+" style="fill: #607788; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 442.616432 88.355145 
+Q 406.040333 143.710467 370.142217 198.03971 
+" style="fill: none; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 374.015975 195.804983 
+L 370.142217 198.03971 
+L 370.67869 193.599868 
+z
+" style="fill: #607788; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(200.758125 230.263324)">基因符号匹配与 Reactome 通路注释</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(150.567187 248.807426)">140 个靶点，418 个药材–靶点对，770 条方剂展开记录</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 296.812242 268.361429 
+Q 203.152458 279.360195 110.714118 290.215524 
+" style="fill: none; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 114.920082 291.735347 
+L 110.714118 290.215524 
+L 114.453555 287.762646 
+z
+" style="fill: #607788; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(77.50824 314.876262)">多标签判定</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(65.50824 333.426926)">分层汇总与复核</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 298.8 270.127055 
+Q 298.8 279.357764 298.8 287.358636 
+" style="fill: none; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 300.8 283.358636 
+L 298.8 287.358636 
+L 296.8 283.358636 
+z
+" style="fill: #607788; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(268.8 314.882824)">靶点投影与</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(268.8 333.473801)">描述性排序</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 300.787758 268.361429 
+Q 394.447542 279.360195 486.885882 290.215524 
+" style="fill: none; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 483.146445 287.762646 
+L 486.885882 290.215524 
+L 482.679918 291.735347 
+z
+" style="fill: #607788; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(436.09176 314.899699)">配方固定的置换参照</text>
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(442.09176 333.473801)">检验标签相似程度</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc0e7f92820">
+   <rect x="8.964" y="7.2" width="579.672" height="345.6"/>
+  </clipPath>
+ </defs>
+</svg>

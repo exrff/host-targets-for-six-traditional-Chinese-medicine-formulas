@@ -1,0 +1,7 @@
+model,formula,observed_unique_targets,null_mean,null_q025,null_q975
+unrestricted_within_cohort,LHQW,62,69.80235,29.0,104.0
+unrestricted_within_cohort,QFPD,120,98.5321,66.0,123.0
+unrestricted_within_cohort,JHQG,48,65.30731,25.0,101.0
+unrestricted_within_cohort,SFJD,54,60.41027,20.0,98.0
+unrestricted_within_cohort,XFBD,79,69.77563,29.0,104.0
+unrestricted_within_cohort,HSBD,76,74.05156,33.0,107.0

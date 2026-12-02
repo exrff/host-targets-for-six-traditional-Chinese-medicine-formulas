@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+核对/
+*.zip
+review-inputs/
+.DS_Store
+~$*
+
+# Review inputs stay local unless their redistribution is cleared.
+/图件/figure5_multilayer_network.pdf
+/图件/figure5_multilayer_network.png
+/图件/figure5_multilayer_network.svg
+/图件/图5通路索引.csv
+/补充数据/data/interim/herb_external_id_map.csv
+/补充数据/data/processed/1target_function_annotation_manual_reviewed.xlsx
+/补充数据/data/processed/covid19_target_master.csv
+/补充数据/data/processed/herb_target_evidence_graded_edges.csv
+/补充数据/data/processed/network_edges.csv
+/补充数据/data/processed/network_nodes.csv
+/补充数据/data/processed/target_function_annotation_reviewed.csv
+/补充数据/data/processed/target_function_annotation_rule_based.csv
+/补充数据/data/processed/target_pathway_annotation_full.csv
+/补充数据/data/processed/target_projection_edges.csv
+/补充数据/results/tables/herb_covid_target_match_summary.csv
+/补充数据/results/tables/herb_covid_target_matches_evidence_graded.csv

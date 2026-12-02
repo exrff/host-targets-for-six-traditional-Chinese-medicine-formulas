@@ -1,0 +1,47 @@
+﻿Herb name (pinyin),Chinese name,Formula(s),No. of formulas,No. of unique matched targets,Functional class
+Gan Cao,甘草,LHQW;QFPD;JHQG;SFJD;XFBD;HSBD,6,5,PSH+BIR+IV
+Ku Xing Ren,苦杏仁,LHQW;QFPD;JHQG;XFBD;HSBD,5,1,PSH+BIR
+Ma Huang,麻黄,LHQW;QFPD;JHQG;XFBD;HSBD,5,1,PSH
+Shi Gao,石膏,LHQW;QFPD;JHQG;XFBD;HSBD,5,0,Not classified (no matched target)
+Guang Huo Xiang,广藿香,LHQW;QFPD;XFBD;HSBD,4,50,PSH+BIR+IV
+Lian Qiao,连翘,LHQW;JHQG;SFJD,3,14,PSH+BIR+IV
+Ban Lan Gen,板蓝根,LHQW;SFJD,2,2,PSH+BIR+IV
+Ban Xia,半夏,QFPD;HSBD,2,30,PSH+BIR+IV
+Cang Zhu,苍术,XFBD;HSBD,2,6,PSH+BIR
+Chai Hu,柴胡,QFPD;SFJD,2,6,PSH+BIR
+Da Huang,大黄,LHQW;HSBD,2,3,PSH+BIR
+Fu Ling,茯苓,QFPD;HSBD,2,3,PSH+BIR+IV
+Hu Zhang,虎杖,SFJD;XFBD,2,6,PSH+BIR
+Huang Qin,黄芩,QFPD;JHQG,2,2,PSH+BIR
+Jin Yin Hua,金银花,LHQW;JHQG,2,1,PSH+BIR
+Lu Gen,芦根,SFJD;XFBD,2,17,PSH+BIR+IV
+Ma Bian Cao,马鞭草,SFJD;XFBD,2,30,PSH+BIR+IV
+Qing Hao,青蒿,JHQG;XFBD,2,18,PSH+BIR+IV
+Ting Li Zi,葶苈子,XFBD;HSBD,2,0,Not classified (no matched target)
+Bai Jiang Cao,败酱草,SFJD,1,4,PSH+BIR
+Bai Zhu,白术,QFPD,1,3,PSH+BIR
+Bo He,薄荷,JHQG,1,34,PSH+BIR+IV
+Bo He Nao,薄荷脑,LHQW,1,0,Not classified (no matched target)
+Cao Guo,草果,HSBD,1,0,Not classified (no matched target)
+Chen Pi,陈皮,QFPD,1,1,PSH+BIR
+Chi Shao,赤芍,HSBD,1,6,PSH+BIR+IV
+Gui Zhi,桂枝,QFPD,1,3,PSH+BIR+IV
+Hong Jing Tian,红景天,LHQW,1,4,PSH+BIR
+Hou Po,厚朴,HSBD,1,3,PSH+BIR
+Hua Ju Hong,化橘红,XFBD,1,33,PSH+BIR+IV
+Huang Qi,黄芪,HSBD,1,2,PSH+BIR
+Kuan Dong Hua,款冬花,QFPD,1,1,PSH+BIR
+Mian Ma Guan Zhong,绵马贯众,LHQW,1,0,Not classified (no matched target)
+Niu Bang Zi,牛蒡子,JHQG,1,0,Not classified (no matched target)
+Shan Yao,山药,QFPD,1,2,PSH+BIR
+She Gan,射干,QFPD,1,59,PSH+BIR+IV
+Sheng Jiang,生姜,QFPD,1,7,PSH+BIR+IV
+Xi Xin,细辛,QFPD,1,1,BIR
+Yi Yi Ren,薏苡仁,XFBD,1,0,Not classified (no matched target)
+Yu Xing Cao,鱼腥草,LHQW,1,3,PSH+BIR
+Ze Xie,泽泻,QFPD,1,0,Not classified (no matched target)
+Zhe Bei Mu,浙贝母,JHQG,1,0,Not classified (no matched target)
+Zhi Mu,知母,JHQG,1,5,PSH+BIR
+Zhi Shi,枳实,QFPD,1,2,PSH+BIR
+Zhu Ling,猪苓,QFPD,1,0,Not classified (no matched target)
+Zi Wan,紫菀,QFPD,1,50,PSH+BIR+IV

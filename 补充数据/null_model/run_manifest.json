@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-16",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "seed_stratified": 20261116,
+  "seed_unrestricted": 20261117,
+  "monte_carlo_per_model": 100000,
+  "exact_stratified_configs": 30,
+  "exact_unrestricted_configs": 1260,
+  "formulas": 6,
+  "unique_herbs_all": 46,
+  "matched_herbs": 36,
+  "unique_targets": 140,
+  "unique_herb_target_pairs": 418,
+  "formula_repeated_rows": 770,
+  "matched_formula_herb_memberships": 66,
+  "swappable_herbs_exact_count": 29,
+  "degree_group_sizes": {
+    "1": 6,
+    "2": 5,
+    "3": 6,
+    "4": 2,
+    "5": 2,
+    "6": 4,
+    "7": 1,
+    "14": 1,
+    "17": 1,
+    "18": 1,
+    "30": 2,
+    "33": 1,
+    "34": 1,
+    "50": 2,
+    "59": 1
+  },
+  "inputs": {
+    "composition": {
+      "path": "data/interim/formula_herb_master.csv",
+      "sha256": "8c7b74fadfe9ebb0a89954aa87220c5fb292e0195eaa56712eef3d2ebda4ded7"
+    },
+    "edges": {
+      "path": "results/tables/herb_covid_target_matches_evidence_graded.csv",
+      "sha256": "6978b835b941408c18fc69efcceec6bd8f3bc39d97183f5966ea128f6e9a04f5"
+    },
+    "annotation": {
+      "path": "data/processed/target_function_annotation_reviewed.csv",
+      "sha256": "0b24af21730af1c40f8c527dda87377a4a5f4284ebb748ee6b5f6d0806767b92"
+    },
+    "original_profile": {
+      "path": "results/tables/figure8_formula_functional_profile.csv",
+      "sha256": "48e31ba9cf99efb359a018e7a5d6b82585f899e25f3b3c4a1c0b0dc98c3b3efe"
+    }
+  },
+  "validation": "All input/profile/invariant/enumeration-vs-simulation assertions passed.",
+  "limitations": [
+    "within_cohort_only_no_external_background",
+    "fixed_unvalidated_classification",
+    "mixed_evidence_no_pharmacological_direction",
+    "no_formula_specificity_or_HPI_validation"
+  ]
+}

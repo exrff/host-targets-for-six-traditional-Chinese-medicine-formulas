@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="238.110236pt" height="102.047244pt" viewBox="0 0 238.110236 102.047244" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T15:00:12.165701</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 102.047244 
+L 238.110236 102.047244 
+L 238.110236 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 8.999376 72.820913 
+L 74.363017 72.820913 
+Q 76.903654 72.820913 76.903654 71.743294 
+L 76.903654 8.751572 
+Q 76.903654 7.673953 74.363017 7.673953 
+L 8.999376 7.673953 
+Q 6.45874 7.673953 6.45874 8.751572 
+L 6.45874 71.743294 
+Q 6.45874 72.820913 8.999376 72.820913 
+z
+" clip-path="url(#p4bb244257d)" style="fill: #e7eff7; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 86.373298 72.820913 
+L 151.736939 72.820913 
+Q 154.277575 72.820913 154.277575 71.743294 
+L 154.277575 8.751572 
+Q 154.277575 7.673953 151.736939 7.673953 
+L 86.373298 7.673953 
+Q 83.832661 7.673953 83.832661 8.751572 
+L 83.832661 71.743294 
+Q 83.832661 72.820913 86.373298 72.820913 
+z
+" clip-path="url(#p4bb244257d)" style="fill: #e7f2ee; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 163.747219 72.820913 
+L 229.11086 72.820913 
+Q 231.651496 72.820913 231.651496 71.743294 
+L 231.651496 8.751572 
+Q 231.651496 7.673953 229.11086 7.673953 
+L 163.747219 7.673953 
+Q 161.206583 7.673953 161.206583 8.751572 
+L 161.206583 71.743294 
+Q 161.206583 72.820913 163.747219 72.820913 
+z
+" clip-path="url(#p4bb244257d)" style="fill: #f8efe0; stroke: #738998; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(27.704759 32.057152)">6 首方剂</text>
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(25.593697 42.764621)">46 种药材</text>
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(30.881197 53.504152)">及组分</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(95.767618 32.025089)">36 种匹配药材</text>
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(102.967618 42.757308)">34 种兼具</text>
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(100.592181 53.588527)">PSH 与 BIR</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(182.029039 32.025089)">分层置换</text>
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(182.029039 42.764621)">精确检验</text>
+    <text style="font-size: 7.2px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; fill: #1d3545" transform="translate(181.315227 53.710027)">P＝0.800</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 78.786463 40.247433 
+Q 80.138099 40.247433 80.259898 40.247433 
+" style="fill: none; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 76.259898 38.247433 
+L 80.259898 40.247433 
+L 76.259898 42.247433 
+z
+" style="fill: #607788; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 156.391351 40.247433 
+Q 157.742987 40.247433 157.864787 40.247433 
+" style="fill: none; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 153.864787 38.247433 
+L 157.864787 40.247433 
+L 153.864787 42.247433 
+z
+" style="fill: #607788; stroke: #607788; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.1px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle; fill: #1d3545" x="119.055118" y="91.61526" transform="rotate(-0 119.055118 91.61526)">标签相似程度处于条件置换参照范围</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4bb244257d">
+   <rect x="3.571654" y="2.040945" width="230.966929" height="97.965354"/>
+  </clipPath>
+ </defs>
+</svg>

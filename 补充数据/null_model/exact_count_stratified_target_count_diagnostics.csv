@@ -1,0 +1,7 @@
+model,formula,observed_unique_targets,null_mean,null_q025,null_q975
+exact_count_stratified,LHQW,62,62.46859,57.0,68.0
+exact_count_stratified,QFPD,120,114.32672,109.0,120.0
+exact_count_stratified,JHQG,48,48.29964,47.0,50.0
+exact_count_stratified,SFJD,54,55.31784,50.0,61.0
+exact_count_stratified,XFBD,79,82.75471,78.0,90.0
+exact_count_stratified,HSBD,76,74.81509,69.0,81.0

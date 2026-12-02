@@ -1,0 +1,141 @@
+﻿Composite rank,Gene symbol,Target name,Primary category,No. of associated herbs,Degree,Weighted degree,Betweenness centrality,Closeness centrality,Eigenvector centrality,Clustering coefficient,Community ID,Composite hub score
+1,NFKB1,nuclear factor kappa B subunit 1,BIR,14,125,340.0,0.0263,0.9085,0.2224,0.1027,1,0.9929
+2,IL1B,interleukin 1 beta,BIR,19,124,346.0,0.0247,0.9026,0.2283,0.1052,1,0.99
+3,CASP3,caspase 3,PSH,14,122,325.0,0.0271,0.891,0.2139,0.1046,1,0.9743
+4,HMOX1,heme oxygenase 1,PSH,13,124,339.0,0.0176,0.9026,0.2239,0.1041,1,0.9736
+5,GABPA,GA binding protein transcription factor subunit alpha,PSH,12,124,336.0,0.0176,0.9026,0.2217,0.1036,1,0.9693
+6,SOD1,superoxide dismutase 1,PSH,12,122,321.0,0.0224,0.891,0.2122,0.104,1,0.9643
+7,AKT1,AKT serine/threonine kinase 1,PSH,12,120,320.0,0.0179,0.8797,0.2128,0.1075,1,0.95
+8,BAX,"BCL2 associated X, apoptosis regulator",PSH,9,121,300.0,0.0211,0.8854,0.1936,0.1014,1,0.9471
+9,PRKAA1,protein kinase AMP-activated catalytic subunit alpha 1,PSH,10,112,272.0,0.0235,0.8373,0.1768,0.109,1,0.9321
+10,MAPK14,mitogen-activated protein kinase 14,PSH,12,118,319.0,0.0069,0.8688,0.2122,0.1114,1,0.9057
+11,NLRP3,NLR family pyrin domain containing 3,BIR,10,118,299.0,0.008,0.8688,0.1956,0.1069,1,0.9043
+12,PPARG,peroxisome proliferator activated receptor gamma,PSH,7,108,231.0,0.0124,0.8176,0.152,0.1001,1,0.8986
+13,TP53,tumor protein p53,PSH,6,112,247.0,0.0075,0.8274,0.1572,0.1033,1,0.885
+14,KEAP1,kelch like ECH associated protein 1,PSH,6,99,199.0,0.0101,0.768,0.131,0.1035,1,0.8621
+15,MAPK1,mitogen-activated protein kinase 1,PSH,4,99,169.0,0.0127,0.768,0.1058,0.0952,2,0.8621
+16,STAT3,signal transducer and activator of transcription 3,PSH,6,100,214.0,0.0084,0.7809,0.1405,0.1088,1,0.8614
+17,CAT,catalase,PSH,10,109,291.0,0.0042,0.8225,0.197,0.1205,1,0.8593
+18,EPHB2,EPH receptor B2,Unresolved,5,92,157.0,0.0219,0.7473,0.1014,0.1021,4,0.855
+19,GPX1,glutathione peroxidase 1,PSH,9,109,269.0,0.0042,0.8225,0.1776,0.115,1,0.8521
+20,TGFB1,transforming growth factor beta 1,PSH,5,97,188.0,0.0085,0.768,0.1242,0.1068,1,0.8471
+21,PARP1,poly(ADP-ribose) polymerase 1,Unresolved,5,103,218.0,0.0043,0.7853,0.1395,0.1108,1,0.835
+22,SIRT1,sirtuin 1,PSH,5,103,218.0,0.0043,0.7853,0.1395,0.1108,1,0.835
+23,STAT1,signal transducer and activator of transcription 1,IV,5,89,173.0,0.0093,0.7277,0.1161,0.1105,1,0.8229
+24,SOD2,superoxide dismutase 2,PSH,5,96,178.0,0.0054,0.7554,0.1136,0.1081,4,0.8186
+25,SREBF1,sterol regulatory element binding transcription factor 1,PSH,3,92,136.0,0.011,0.7394,0.0808,0.0914,2,0.8157
+26,SMAD3,SMAD family member 3,PSH,4,91,144.0,0.0106,0.7354,0.0905,0.0993,2,0.815
+27,PPARGC1A,PPARG coactivator 1 alpha,PSH,4,90,160.0,0.009,0.7316,0.1039,0.1024,1,0.8143
+28,PIK3CA,"phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",PSH,4,88,148.0,0.0107,0.7316,0.0956,0.098,2,0.8107
+29,MTOR,mechanistic target of rapamycin kinase,PSH,4,91,156.0,0.0075,0.7433,0.1014,0.1044,4,0.8071
+30,TFAM,"transcription factor A, mitochondrial",PSH,3,91,136.0,0.01,0.7354,0.0821,0.0934,4,0.8043
+31,MAPK9,mitogen-activated protein kinase 9,PSH,4,86,160.0,0.0054,0.7165,0.1078,0.113,1,0.7879
+32,JAK2,Janus kinase 2,PSH,3,85,120.0,0.0085,0.7128,0.0724,0.096,4,0.7614
+33,SMAD2,SMAD family member 2,PSH,3,84,111.0,0.0093,0.7092,0.0653,0.0938,2,0.7529
+34,CCND1,cyclin D1,PSH,3,81,130.0,0.0058,0.7056,0.0823,0.1059,4,0.7493
+35,CTNNB1,catenin beta 1,PSH,3,81,130.0,0.0058,0.7056,0.0823,0.1059,4,0.7493
+36,BRD2,bromodomain containing 2,IV,3,83,123.0,0.0049,0.7056,0.0777,0.1029,2,0.7379
+37,PLOD1,"procollagen-lysine,2-oxoglutarate 5-dioxygenase 1",PSH,3,83,123.0,0.0049,0.7056,0.0777,0.1029,2,0.7379
+38,TJP1,tight junction protein 1,IV,5,79,152.0,0.004,0.6915,0.1055,0.1222,1,0.7171
+39,MAPK3,mitogen-activated protein kinase 3,IV,3,76,116.0,0.0064,0.6814,0.074,0.1033,2,0.7164
+40,NFE2L2,"nuclear factor, erythroid 2 like 2",PSH,3,76,116.0,0.0064,0.6814,0.074,0.1033,2,0.7164
+41,HMGB1,high mobility group box 1,PSH,2,83,107.0,0.0056,0.7056,0.0624,0.0944,2,0.7129
+42,SOX2,SRY-box transcription factor 2,PSH,3,81,110.0,0.0043,0.6985,0.0664,0.1,4,0.6929
+43,HSPA5,heat shock protein family A (Hsp70) member 5,PSH,2,81,107.0,0.0046,0.6985,0.0637,0.0984,4,0.6929
+44,LDHB,lactate dehydrogenase B,Unresolved,2,81,107.0,0.0046,0.6985,0.0637,0.0984,4,0.6929
+45,CPT1A,carnitine palmitoyltransferase 1A,PSH,4,67,87.0,0.012,0.6588,0.0546,0.0968,3,0.6764
+46,GSK3B,glycogen synthase kinase 3 beta,IV,3,65,86.0,0.0106,0.6526,0.0548,0.0997,4,0.66
+47,ABCC2,ATP binding cassette subfamily C member 2,Unresolved,2,71,90.0,0.0058,0.6715,0.0551,0.0984,2,0.6586
+48,SNCA,synuclein alpha,BIR,2,64,78.0,0.0118,0.6406,0.0484,0.095,3,0.6393
+49,TLR4,toll like receptor 4,BIR,3,62,68.0,0.0192,0.6376,0.041,0.0965,2,0.6343
+50,FAS,Fas cell surface death receptor,PSH,3,62,65.0,0.0192,0.6376,0.0368,0.0927,2,0.6314
+51,LYN,"LYN proto-oncogene, Src family tyrosine kinase",PSH,3,72,115.0,0.0026,0.6683,0.0765,0.1168,4,0.6221
+52,PXN,paxillin,PSH,3,72,115.0,0.0026,0.6683,0.0765,0.1168,4,0.6221
+53,CYCS,"cytochrome c, somatic",PSH,2,72,98.0,0.0034,0.6683,0.0604,0.1053,4,0.6079
+54,TFEB,transcription factor EB,PSH,2,72,98.0,0.0034,0.6683,0.0604,0.1053,4,0.6079
+55,ACOX1,acyl-CoA oxidase 1,PSH,2,63,81.0,0.0049,0.6465,0.0518,0.1043,3,0.6036
+56,PPARA,peroxisome proliferator activated receptor alpha,PSH,2,63,81.0,0.0049,0.6465,0.0518,0.1043,3,0.6036
+57,BCL2L1,BCL2 like 1,PSH,3,57,94.0,0.0044,0.629,0.0704,0.123,1,0.6036
+58,APP,amyloid beta precursor protein,PSH,2,69,91.0,0.003,0.6588,0.0587,0.1074,1,0.5879
+59,HIF1A,hypoxia inducible factor 1 subunit alpha,PSH,3,66,88.0,0.0023,0.6495,0.0559,0.1102,2,0.5614
+60,NQO1,NAD(P)H quinone dehydrogenase 1,PSH,4,53,70.0,0.0088,0.6123,0.0487,0.1139,1,0.5579
+61,CTSK,cathepsin K,PSH,2,65,87.0,0.0021,0.6465,0.0556,0.1118,2,0.5486
+62,RIPK1,receptor interacting serine/threonine kinase 1,BIR,2,65,87.0,0.0021,0.6465,0.0556,0.1118,2,0.5471
+63,BECN1,beclin 1,IV,2,59,78.0,0.0032,0.629,0.0536,0.1129,1,0.5286
+64,ICAM1,intercellular adhesion molecule 1,PSH,2,53,54.0,0.0114,0.6096,0.0314,0.0944,3,0.515
+65,MKI67,marker of proliferation Ki-67,Unresolved,3,58,85.0,0.0019,0.6261,0.0594,0.124,1,0.5
+66,CDH1,cadherin 1,PSH,2,58,82.0,0.002,0.6261,0.0567,0.1214,1,0.5
+67,ABCB11,ATP binding cassette subfamily B member 11,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+68,ACE2,angiotensin I converting enzyme 2,IV,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+69,BNIP3,BCL2 interacting protein 3,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+70,BNIP3L,BCL2 interacting protein 3 like,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+71,CAMK2G,calcium/calmodulin dependent protein kinase II gamma,BIR,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+72,CSNK2A1,casein kinase 2 alpha 1,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+73,EIF2AK3,eukaryotic translation initiation factor 2 alpha kinase 3,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+74,GAA,"glucosidase alpha, acid",BIR,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+75,GPM6A,glycoprotein M6A,Unresolved,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+76,HMGCR,3-hydroxy-3-methylglutaryl-CoA reductase,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+77,HSPB1,heat shock protein family B (small) member 1,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+78,PRKAB1,protein kinase AMP-activated non-catalytic subunit beta 1,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+79,PTPN11,protein tyrosine phosphatase non-receptor type 11,IV,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4757
+80,NOS1,nitric oxide synthase 1,PSH,1,58,58.0,0.0034,0.6261,0.033,0.1004,2,0.4657
+81,IKBKB,inhibitor of nuclear factor kappa B kinase subunit beta,IV,3,47,75.0,0.0029,0.594,0.0573,0.1298,1,0.4271
+82,ATF6,activating transcription factor 6,PSH,1,49,49.0,0.004,0.6017,0.0311,0.1072,4,0.4186
+83,IL18,interleukin 18,PSH,1,49,49.0,0.004,0.6017,0.0311,0.1072,4,0.4186
+84,LDHA,lactate dehydrogenase A,Unresolved,1,49,49.0,0.004,0.6017,0.0311,0.1072,4,0.4186
+85,ABCB1,ATP binding cassette subfamily B member 1,PSH,2,34,34.0,0.0305,0.5697,0.0224,0.1011,3,0.4157
+86,GFAP,glial fibrillary acidic protein,PSH,1,49,49.0,0.004,0.6017,0.0311,0.1072,4,0.4129
+87,GGT1,gamma-glutamyltransferase 1,PSH,1,49,49.0,0.004,0.6017,0.0311,0.1072,4,0.4129
+88,SRC,"SRC proto-oncogene, non-receptor tyrosine kinase",PSH,1,49,49.0,0.004,0.6017,0.0311,0.1072,4,0.4129
+89,TNNI3,"troponin I3, cardiac type",PSH,1,49,49.0,0.004,0.6017,0.0311,0.1072,4,0.4129
+90,VIM,vimentin,IV,1,49,49.0,0.004,0.6017,0.0311,0.1072,4,0.4129
+91,CREB1,cAMP responsive element binding protein 1,PSH,2,35,37.0,0.0154,0.572,0.0247,0.1002,3,0.4093
+92,NGF,nerve growth factor,PSH,2,49,65.0,0.0006,0.5991,0.0453,0.1257,3,0.3871
+93,ROCK2,Rho associated coiled-coil containing protein kinase 2,Unresolved,2,49,65.0,0.0006,0.5991,0.0453,0.1257,3,0.3871
+94,BCAM,basal cell adhesion molecule (Lutheran blood group),Unresolved,1,49,49.0,0.0036,0.5991,0.0297,0.1047,3,0.3786
+95,CDC25C,cell division cycle 25C,PSH,1,49,49.0,0.0036,0.5991,0.0297,0.1047,3,0.3786
+96,CLDN1,claudin 1,PSH,1,49,49.0,0.0036,0.5991,0.0297,0.1047,3,0.3786
+97,EHMT2,euchromatic histone lysine methyltransferase 2,Unresolved,1,49,49.0,0.0036,0.5991,0.0297,0.1047,3,0.3786
+98,PRRT2,proline rich transmembrane protein 2,Unresolved,1,49,49.0,0.0036,0.5991,0.0297,0.1047,3,0.3786
+99,PTK2,protein tyrosine kinase 2,PSH,1,49,49.0,0.0036,0.5991,0.0297,0.1047,3,0.3786
+100,PTPN1,protein tyrosine phosphatase non-receptor type 1,PSH,1,49,49.0,0.0036,0.5991,0.0297,0.1047,3,0.3786
+101,MUC5AC,"mucin 5AC, oligomeric mucus/gel-forming",BIR,3,35,37.0,0.0066,0.572,0.0242,0.1024,3,0.375
+102,TLR7,toll like receptor 7,IV,1,49,49.0,0.0036,0.5991,0.0297,0.1047,3,0.3729
+103,FLG,filaggrin,PSH,1,33,33.0,0.0027,0.5605,0.0259,0.1241,1,0.2771
+104,IL17A,interleukin 17A,BIR,1,33,33.0,0.0027,0.5605,0.0259,0.1241,1,0.2771
+105,MPO,myeloperoxidase,BIR,1,33,33.0,0.0027,0.5605,0.0259,0.1241,1,0.2771
+106,BIRC3,baculoviral IAP repeat containing 3,BIR,1,32,32.0,0.0019,0.565,0.0224,0.1142,3,0.2457
+107,CDH2,cadherin 2,PSH,1,32,32.0,0.0019,0.565,0.0224,0.1142,3,0.2457
+108,SLC22A8,solute carrier family 22 member 8,Unresolved,1,32,32.0,0.0019,0.565,0.0224,0.1142,3,0.2457
+109,KRAS,"KRAS proto-oncogene, GTPase",PSH,1,29,29.0,0.0023,0.5516,0.0229,0.1247,1,0.2314
+110,XIAP,X-linked inhibitor of apoptosis,PSH,1,29,29.0,0.0023,0.5516,0.0229,0.1247,1,0.2314
+111,GSDMD,gasdermin D,PSH,2,29,31.0,0.0007,0.5494,0.0213,0.1143,5,0.1986
+112,ADAM10,ADAM metallopeptidase domain 10,PSH,1,29,29.0,0.0009,0.5494,0.0189,0.1097,5,0.1907
+113,AHR,aryl hydrocarbon receptor,PSH,1,29,29.0,0.0009,0.5494,0.0189,0.1097,5,0.1907
+114,FASN,fatty acid synthase,PSH,1,29,29.0,0.0009,0.5494,0.0189,0.1097,5,0.1907
+115,FN1,fibronectin 1,PSH,1,29,29.0,0.0009,0.5494,0.0189,0.1097,5,0.1907
+116,HDAC9,histone deacetylase 9,Unresolved,1,29,29.0,0.0009,0.5494,0.0189,0.1097,5,0.1907
+117,PCK2,"phosphoenolpyruvate carboxykinase 2, mitochondrial",PSH,1,29,29.0,0.0009,0.5494,0.0189,0.1097,5,0.1907
+118,TET3,tet methylcytosine dioxygenase 3,Unresolved,1,29,29.0,0.0009,0.5494,0.0189,0.1097,5,0.1907
+119,TMPRSS11D,transmembrane serine protease 11D,IV,1,29,29.0,0.0009,0.5494,0.0189,0.1097,5,0.1907
+120,CHUK,component of inhibitor of nuclear factor kappa B kinase complex,IV,1,13,13.0,0.0004,0.5092,0.0091,0.1191,1,0.1429
+121,JAK1,Janus kinase 1,BIR,1,13,13.0,0.0004,0.5092,0.0091,0.1191,1,0.1429
+122,JUN,"Jun proto-oncogene, AP-1 transcription factor subunit",PSH,1,13,13.0,0.0004,0.5092,0.0091,0.1191,1,0.1429
+123,AGER,advanced glycosylation end-product specific receptor,BIR,1,6,6.0,0.0,0.486,0.0039,0.1077,6,0.1071
+124,SLC52A2,solute carrier family 52 member 2,Unresolved,1,6,6.0,0.0,0.486,0.0039,0.1077,6,0.1071
+125,TIMP2,TIMP metallopeptidase inhibitor 2,PSH,1,6,6.0,0.0,0.486,0.0039,0.1077,6,0.1071
+126,ACACA,acetyl-CoA carboxylase alpha,PSH,1,5,5.0,0.0001,0.4877,0.0027,0.1034,3,0.1036
+127,ALDH7A1,aldehyde dehydrogenase 7 family member A1,PSH,1,5,5.0,0.0001,0.4877,0.0027,0.1034,3,0.1036
+128,SELP,selectin P,PSH,1,5,5.0,0.0,0.4826,0.0019,0.0935,3,0.0821
+129,TF,transferrin,PSH,1,5,5.0,0.0,0.4826,0.0019,0.0935,3,0.0821
+130,KRT18,keratin 18,PSH,1,5,5.0,0.0,0.4793,0.0024,0.0967,3,0.0779
+131,PRKACA,protein kinase cAMP-activated catalytic subunit alpha,PSH,1,5,5.0,0.0,0.4793,0.0024,0.0967,3,0.0779
+132,SLC17A5,solute carrier family 17 member 5,Unresolved,1,5,5.0,0.0,0.4793,0.0024,0.0967,3,0.0779
+133,PDE3B,phosphodiesterase 3B,Unresolved,1,4,4.0,0.0,0.4826,0.0033,0.1351,2,0.0764
+134,TRPC4,transient receptor potential cation channel subfamily C member 4,Unresolved,1,2,2.0,0.0,0.4826,0.0025,0.1795,1,0.0564
+135,AP4M1,adaptor related protein complex 4 subunit mu 1,Unresolved,1,2,2.0,0.0,0.4793,0.0024,0.1853,1,0.0436
+136,CASP8,caspase 8,PSH,1,2,2.0,0.0,0.4777,0.0014,0.105,2,0.0386
+137,CAV1,caveolin 1,IV,1,2,2.0,0.0,0.3648,0.0001,0.0833,3,0.0221
+138,F2,"coagulation factor II, thrombin",PSH,1,2,2.0,0.0,0.3648,0.0001,0.0833,3,0.0221
+139,CDKN2A,cyclin dependent kinase inhibitor 2A,PSH,1,1,1.0,0.0,0.4572,0.001,0.0,1,0.0193
+140,LAMP1,lysosomal associated membrane protein 1,PSH,1,1,1.0,0.0,0.429,0.0006,0.0,4,0.0164
