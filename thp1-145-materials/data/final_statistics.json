@@ -1,0 +1,48 @@
+{
+  "overlap": [
+    [
+      1199,
+      153,
+      112
+    ],
+    [
+      153,
+      739,
+      236
+    ],
+    [
+      112,
+      236,
+      926
+    ]
+  ],
+  "panel_overlap": [
+    [
+      502,
+      105,
+      74
+    ],
+    [
+      105,
+      397,
+      151
+    ],
+    [
+      74,
+      151,
+      413
+    ]
+  ],
+  "repair": {
+    "label_above95": 79,
+    "matched_above95": 68
+  },
+  "inflammation": {
+    "label_above95": 67,
+    "matched_above95": 40
+  },
+  "other_immune_regulation": {
+    "label_above95": 64,
+    "matched_above95": 2
+  }
+}
